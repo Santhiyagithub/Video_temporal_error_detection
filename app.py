@@ -91,5 +91,9 @@ def serve_video(filename):
 
 
 # -------- RUN --------
+
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=10000)
+    # Get the port from the environment variable 'PORT'
+    # Default to 10000 if 'PORT' is not set
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
